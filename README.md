@@ -3,7 +3,7 @@
 - 🌱 I’m currently learning a lot of things
 - 📫 How to reach me discord, email and X(formaly twitter)
 - 😄 Pronouns: He/him
-- ⚡ Fun fact: uhm no
+- ⚡ Fun fact: uhm nothing
 
 <!---
 wildbracker/wildbracker is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
