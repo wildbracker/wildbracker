@@ -63,7 +63,7 @@ I'll only ever practice on platforms and systems I'm allowed to test.
 
 ## 🤝 Connect
 
-[![LinkedIn](<img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/29e6bb88-1459-4e4d-95da-4f87fa95cfc5" />)](https://linkedin.com/in/wildbracker)
+[![LinkedIn](<img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/29e6bb88-1459-4e4d-95da-4f87fa95cfc5" />)](https://www.linkedin.com/in/amine-malainine-0197a1246/)
 [![Discord](<img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/db9629d1-6cbb-405f-b1aa-eb02868fcc6b" />)](https://discordapp.com/users/1353392475150225488)
 
 
