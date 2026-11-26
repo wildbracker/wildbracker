@@ -34,14 +34,6 @@
 
 ---
 
-## 🛠️ What I'm Learning
-
-- **C**: pointers, memory, string handling, building my own libft
-- **Git**: commits, branches, pushing to the 42 vogsphere and GitHub
-- **Linux / shell**: day-to-day terminal use at school
-
----
-
 ## 🗺️ Where I'm Headed
 
 I'm not there yet, and that's the point of this profile. My rough path:
