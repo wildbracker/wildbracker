@@ -1,14 +1,14 @@
 <div align="center">
 
-# 👋 Hi, I'm [YOUR NAME]
+# 👋 Hi, I'm Wildbracker
 
 ### 1337 Rabat student · Cybersecurity enthusiast · Aiming for DevSecOps
 
-![42 Network](<img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/00ee9cb1-fa69-4800-a90d-af2e4d4ecd71" />
+![42 Network](<img alt="image" src="https://github.com/user-attachments/assets/00ee9cb1-fa69-4800-a90d-af2e4d4ecd71" />
 )
-![C](<img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/d974eae5-8f7e-46bd-8ec9-e740ae7cd36c" />
+![C](<img alt="image" src="https://github.com/user-attachments/assets/d974eae5-8f7e-46bd-8ec9-e740ae7cd36c" />
 )
-![Git](<img width="280" height="280" alt="image" src="https://github.com/user-attachments/assets/0aa8bb89-5b1a-464e-9dad-0f64c6a2ec5a" />
+![Git](<img alt="image" src="https://github.com/user-attachments/assets/0aa8bb89-5b1a-464e-9dad-0f64c6a2ec5a" />
 )
 
 </div>
